@@ -1,1 +1,4 @@
-# Como configurar as LSP's
+# How to configure LSP's
+
+
+-- 
