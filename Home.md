@@ -8,10 +8,16 @@ This module handle the plugins installation and management.
 
 ### Lua Files
 
-Module entry point: `/lua/user/plugins/install/init.lua`
+Module folder: `/lua/user/plugins/install`.
 
-Exports a table of the plugins and make some smalls configs:`/lua/user/plugins/install/plugins.lua`
 
+1. `/lua/user/plugins/install/init.lua`
+
+Module entry point
+
+2. `/lua/user/plugins/install/plugins.lua`
+
+Exports a table of the plugins and make some smalls configs.
 
 `/lua/user/plugins/install/install.lua`
 
