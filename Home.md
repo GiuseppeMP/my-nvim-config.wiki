@@ -26,6 +26,8 @@ Iterate the plugins and install them using packer.
 5. `/lua/user/plugins/install/setup_lazy.lua`
 Iterate the plugins and install them using lazy.
 
+You can use another plugin manager, just write a setup module like `setup_lazy` and use it in `install.lua`.
+
 ### Add or remove a plugin
 
 Just add or remove it from the plugins table at `plugins.lua`.
