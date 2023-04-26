@@ -10,18 +10,23 @@ This Wiki it's for folks that are using my configs as base and want to change/re
 This module handle the plugins installation and management.
 
 `/lua/user/plugins/install/init.lua`
+
 → module entry point the flag `vim.g.plugin_manager` can be set to `lazy` or `packer`.
 
 `/lua/user/plugins/install/plugins.lua`
+
 → exports a table of the plugins and make some smalls configs.
 
 `/lua/user/plugins/install/install.lua`
+
 → iterate the plugins and install them with the package manager defined in `vim.g.plugin_manager`.
 
 `/lua/user/plugins/install/setup_packer.lua`
+
 → iterate the plugins and install them using packer.
 
 `/lua/user/plugins/install/setup_lazy.lua`
+
 → iterate the plugins and install them using lazy.
 
 ### Add or remove a plugin
