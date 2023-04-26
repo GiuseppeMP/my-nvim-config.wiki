@@ -15,20 +15,16 @@ Module folder: `/lua/user/plugins/install`.
 Module entry point
 
 2. `/lua/user/plugins/install/plugins.lua`
-
 Exports a table of the plugins and make some smalls configs.
 
-`/lua/user/plugins/install/install.lua`
+3. `/lua/user/plugins/install/install.lua`
+Iterate the plugins and install them with the package manager defined in `vim.g.plugin_manager`.
 
-→ Iterate the plugins and install them with the package manager defined in `vim.g.plugin_manager`.
+4. `/lua/user/plugins/install/setup_packer.lua`
+Iterate the plugins and install them using packer.
 
-`/lua/user/plugins/install/setup_packer.lua`
-
-→ Iterate the plugins and install them using packer.
-
-`/lua/user/plugins/install/setup_lazy.lua`
-
-→ Iterate the plugins and install them using lazy.
+5. `/lua/user/plugins/install/setup_lazy.lua`
+Iterate the plugins and install them using lazy.
 
 ### Add or remove a plugin
 
