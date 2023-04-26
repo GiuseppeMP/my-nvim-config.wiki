@@ -12,7 +12,6 @@ Module folder: `/lua/user/plugins/install`.
 
 
 1. `/lua/user/plugins/install/init.lua`
-
 Module entry point
 
 2. `/lua/user/plugins/install/plugins.lua`
