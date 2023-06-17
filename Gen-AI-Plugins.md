@@ -30,6 +30,10 @@ api_key_cmd = "op read op://private/open_ai/api_key --no-newline",
 
 In order to get this configuration work, you'll need to integrate 1Password App with 1Password CLI, instructions [1Password Instructions](https://developer.1password.com/docs/cli/get-started/).
 
+Don't forget to authenticate the CLI with the App Integration:
+![image](https://github.com/GiuseppeMP/my-nvim-config/assets/4944009/47e5cdf6-ca11-40e7-8c40-d26178fac359)
+
+
 
 
 
